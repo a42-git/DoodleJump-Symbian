@@ -67,7 +67,7 @@ Open `DoodleJump.pro` in Qt Creator, select the Symbian Device target and config
 
 Run qmake, apply the raster icon packaging patch and build the project.
 
-See `BUILD_ICON.md` for detailed icon packaging instructions.
+See the [icon packaging guide](BUILD_ICON.md) for detailed instructions.
 
 ## Debug mode
 
@@ -95,7 +95,7 @@ This is an unofficial, non-commercial fan and software preservation project. It 
 
 The licensing of independently developed port code is separate from that of the original game materials. No ownership of the original Doodle Jump intellectual property is claimed.
 
-See `THIRD_PARTY_NOTICES.md` for further information.
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for licensing and attribution information.
 
 ---
 
