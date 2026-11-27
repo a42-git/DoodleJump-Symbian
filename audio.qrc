@@ -1,0 +1,22 @@
+<RCC><qresource prefix="/audio">
+<file alias="4.pcm">audio/4.pcm</file>
+<file alias="5.pcm">audio/5.pcm</file>
+<file alias="6.pcm">audio/6.pcm</file>
+<file alias="7.pcm">audio/7.pcm</file>
+<file alias="8.pcm">audio/8.pcm</file>
+<file alias="9.pcm">audio/9.pcm</file>
+<file alias="10.pcm">audio/10.pcm</file>
+<file alias="11.pcm">audio/11.pcm</file>
+<file alias="12.pcm">audio/12.pcm</file>
+<file alias="13.pcm">audio/13.pcm</file>
+<file alias="14.pcm">audio/14.pcm</file>
+<file alias="15.pcm">audio/15.pcm</file>
+<file alias="16.pcm">audio/16.pcm</file>
+<file alias="17.pcm">audio/17.pcm</file>
+<file alias="19.pcm">audio/19.pcm</file>
+<file alias="20.pcm">audio/20.pcm</file>
+<file alias="21.pcm">audio/21.pcm</file>
+<file alias="22.pcm">audio/22.pcm</file>
+<file alias="23.pcm">audio/23.pcm</file>
+<file alias="24.pcm">audio/24.pcm</file>
+</qresource></RCC>

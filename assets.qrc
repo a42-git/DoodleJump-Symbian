@@ -1,0 +1,27 @@
+<RCC><qresource prefix="/assets"><file alias="background.png">assets/background.png</file><file alias="blue.png">assets/blue.png</file><file alias="break1.png">assets/break1.png</file><file alias="break2.png">assets/break2.png</file><file alias="break3.png">assets/break3.png</file><file alias="brown.png">assets/brown.png</file><file alias="digit0.png">assets/digit0.png</file><file alias="digit1.png">assets/digit1.png</file><file alias="digit2.png">assets/digit2.png</file><file alias="digit3.png">assets/digit3.png</file><file alias="digit4.png">assets/digit4.png</file><file alias="digit5.png">assets/digit5.png</file><file alias="digit6.png">assets/digit6.png</file><file alias="digit7.png">assets/digit7.png</file><file alias="digit8.png">assets/digit8.png</file><file alias="digit9.png">assets/digit9.png</file><file alias="over.png">assets/over.png</file><file alias="platform.png">assets/platform.png</file><file alias="player.png">assets/player.png</file><file alias="player_short.png">assets/player_short.png</file><file alias="white.png">assets/white.png</file><file alias="vertical.png">assets/vertical.png</file><file alias="red0.png">assets/red0.png</file><file alias="red1.png">assets/red1.png</file><file alias="red2.png">assets/red2.png</file><file alias="red3.png">assets/red3.png</file><file alias="red4.png">assets/red4.png</file><file alias="red5.png">assets/red5.png</file><file alias="red6.png">assets/red6.png</file><file alias="red7.png">assets/red7.png</file><file alias="spring.png">assets/spring.png</file><file alias="spring_open.png">assets/spring_open.png</file><file alias="tramp1.png">assets/tramp1.png</file><file alias="tramp2.png">assets/tramp2.png</file><file alias="tramp3.png">assets/tramp3.png</file><file alias="pause.png">assets/pause.png</file><file alias="sprite40.png">assets/sprite40.png</file><file alias="sprite47.png">assets/sprite47.png</file><file alias="sprite46.png">assets/sprite46.png</file><file alias="sprite874.png">assets/sprite874.png</file><file alias="sprite873.png">assets/sprite873.png</file><file alias="sprite41.png">assets/sprite41.png</file><file alias="sprite858.png">assets/sprite858.png</file><file alias="sprite859.png">assets/sprite859.png</file><file alias="sprite860.png">assets/sprite860.png</file><file alias="sprite861.png">assets/sprite861.png</file><file alias="sprite862.png">assets/sprite862.png</file><file alias="sprite863.png">assets/sprite863.png</file><file alias="sprite864.png">assets/sprite864.png</file><file alias="sprite866.png">assets/sprite866.png</file><file alias="sprite867.png">assets/sprite867.png</file><file alias="sprite868.png">assets/sprite868.png</file><file alias="sprite869.png">assets/sprite869.png</file><file alias="sprite870.png">assets/sprite870.png</file><file alias="sprite871.png">assets/sprite871.png</file><file alias="sprite875.png">assets/sprite875.png</file><file alias="sprite876.png">assets/sprite876.png</file><file alias="sprite877.png">assets/sprite877.png</file><file alias="sprite878.png">assets/sprite878.png</file><file alias="sprite879.png">assets/sprite879.png</file><file alias="sprite880.png">assets/sprite880.png</file><file alias="sprite881.png">assets/sprite881.png</file><file alias="sprite882.png">assets/sprite882.png</file><file alias="sprite883.png">assets/sprite883.png</file><file alias="sprite775.png">assets/sprite775.png</file><file alias="sprite776.png">assets/sprite776.png</file><file alias="sprite777.png">assets/sprite777.png</file><file alias="sprite778.png">assets/sprite778.png</file><file alias="sprite779.png">assets/sprite779.png</file><file alias="sprite780.png">assets/sprite780.png</file>    <file alias="sprite830.png">assets/sprite830.png</file>
+    <file alias="sprite831.png">assets/sprite831.png</file>
+    <file alias="sprite832.png">assets/sprite832.png</file>
+    <file alias="sprite833.png">assets/sprite833.png</file>
+    <file alias="sprite834.png">assets/sprite834.png</file>
+    <file alias="sprite835.png">assets/sprite835.png</file>
+    <file alias="sprite836.png">assets/sprite836.png</file>
+    <file alias="sprite837.png">assets/sprite837.png</file>
+    <file alias="sprite838.png">assets/sprite838.png</file>
+    <file alias="sprite839.png">assets/sprite839.png</file>
+    <file alias="sprite840.png">assets/sprite840.png</file>
+    <file alias="sprite841.png">assets/sprite841.png</file>
+    <file alias="sprite842.png">assets/sprite842.png</file>
+    <file alias="sprite843.png">assets/sprite843.png</file>
+    <file alias="sprite844.png">assets/sprite844.png</file>
+    <file alias="sprite845.png">assets/sprite845.png</file>
+    <file alias="sprite846.png">assets/sprite846.png</file>
+    <file alias="sprite847.png">assets/sprite847.png</file>
+    <file alias="sprite848.png">assets/sprite848.png</file>
+    <file alias="sprite849.png">assets/sprite849.png</file>
+    <file alias="sprite850.png">assets/sprite850.png</file>
+    <file alias="sprite851.png">assets/sprite851.png</file>
+    <file alias="sprite853.png">assets/sprite853.png</file>
+    <file alias="sprite854.png">assets/sprite854.png</file>
+    <file alias="sprite855.png">assets/sprite855.png</file>
+    <file alias="sprite856.png">assets/sprite856.png</file>
+</qresource></RCC>

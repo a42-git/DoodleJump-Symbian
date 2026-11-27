@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="/assets">
+    <file alias="background.png">assets/background.png</file>
+    <file alias="digit0.png">assets/digit0.png</file>
+    <file alias="digit1.png">assets/digit1.png</file>
+    <file alias="digit2.png">assets/digit2.png</file>
+    <file alias="digit3.png">assets/digit3.png</file>
+    <file alias="digit4.png">assets/digit4.png</file>
+    <file alias="digit5.png">assets/digit5.png</file>
+    <file alias="digit6.png">assets/digit6.png</file>
+    <file alias="digit7.png">assets/digit7.png</file>
+    <file alias="digit8.png">assets/digit8.png</file>
+    <file alias="digit9.png">assets/digit9.png</file>
+    <file alias="platform.png">assets/platform.png</file>
+    <file alias="player.png">assets/player.png</file>
+    <file alias="player_short.png">assets/player_short.png</file>
+    <file alias="sprite47.png">assets/sprite47.png</file>
+  </qresource>
+</RCC>
